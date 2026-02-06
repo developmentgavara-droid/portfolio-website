@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #111;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: white;
+  padding: 60px;
+  text-align: center;
+}
+
+/* BUTTON */
+.btn {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+}
+
+.feature-box {
+  border: 3px solid #ff4b2b;
+  padding: 20px;
+  width: 25%;
+  background: white;
+}
+
+/* MOVIES */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.movie-card {
+  border: 2px solid black;
+  padding: 20px;
+  background: white;
+  text-align: center;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+
+.modal-box {
+  background: white;
+  width: 300px;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+}

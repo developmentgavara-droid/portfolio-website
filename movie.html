@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movies | MovieHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h1>🎬 MovieHub</h1>
+  <a href="index.html">⬅ Back</a>
+</nav>
+
+<h2 class="page-title">Now Showing</h2>
+
+<div class="movie-grid" id="movieGrid"></div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <span onclick="closeModal()" class="close">×</span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <button class="btn">Proceed to Book</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
